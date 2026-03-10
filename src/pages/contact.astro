@@ -1,0 +1,128 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+---
+<MainLayout
+  title="Contact – Elevate Clean Solutions | Des Moines, Iowa"
+  description="Contact Elevate Clean Solutions for a free quote. Call (515) 207-6289 or fill out the form. Serving Des Moines, Ankeny, Urbandale, West Des Moines and Polk County."
+>
+
+<!-- Page banner -->
+<div class="page-banner">
+  <div class="sparkles" aria-hidden="true">
+    <span class="sparkle" style="top:15%;left:5%;font-size:1.3rem">✦</span>
+    <span class="sparkle" style="top:20%;left:22%;font-size:0.8rem">+</span>
+    <span class="sparkle" style="top:10%;left:50%;font-size:1.1rem">✦</span>
+    <span class="sparkle" style="top:10%;right:20%;font-size:0.9rem">+</span>
+    <span class="sparkle" style="bottom:15%;right:8%;font-size:1.2rem">✦</span>
+  </div>
+  <h1>Contact and order</h1>
+  <div class="underline-bar"></div>
+</div>
+
+<!-- 3-Step process -->
+<section class="contact-steps">
+  <div class="contact-steps-inner">
+
+    <div>
+      <div class="contact-step-circle">
+        <!-- Chat/message icon -->
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+        <span class="contact-step-badge">1</span>
+      </div>
+      <p class="contact-step-title">Step 1<br/>Call us and book a term</p>
+      <p class="contact-step-text">Call (515) 207-6289 or fill out the form below. Tell us your service type and preferred schedule. We respond within one business day.</p>
+    </div>
+
+    <div>
+      <div class="contact-step-circle">
+        <!-- Broom/cleaning icon -->
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M9 3h6l1 7H8L9 3z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M8 10l-2 11h12L16 10"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M10 17h4"/></svg>
+        <span class="contact-step-badge">2</span>
+      </div>
+      <p class="contact-step-title">Step 2<br/>Wait for a cleaner</p>
+      <p class="contact-step-text">Our background-checked team arrives on time with professional equipment and eco-certified products, ready to work from the moment they walk in.</p>
+    </div>
+
+    <div>
+      <div class="contact-step-circle">
+        <!-- Sparkle icon -->
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        <span class="contact-step-badge">3</span>
+      </div>
+      <p class="contact-step-title">Step 3<br/>Come back and enjoy</p>
+      <p class="contact-step-text">Return to a thoroughly cleaned space. We follow documented checklists so quality stays consistent every single visit — guaranteed.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Main contact section -->
+<section class="contact-layout">
+  <div class="contact-layout-inner">
+    <h2 class="contact-layout-title">We working hard to make your place clean</h2>
+
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div class="contact-info-col">
+        <h3>Elevate Clean<br/>Solutions</h3>
+        <p>Reliable scheduling, consistent quality standards, and eco-responsible products.</p>
+        <p style="margin-top:10px;">Serving Des Moines, West Des Moines, Ankeny, Urbandale, Altoona, and surrounding Polk County communities since 2014.</p>
+        <p style="margin-top:12px;">
+          E-mail: <a href="mailto:info@elevatecleansolutions.com">info@elevatecleansolutions.com</a>
+        </p>
+        <p style="margin-top:4px;">
+          Call us: <a href="tel:+15152076289">(515) 207-6289</a>
+        </p>
+        <p style="margin-top:12px;font-size:0.85rem;color:#888;">
+          Mon–Fri: 8am–6pm<br/>
+          Sat: 9am–3pm<br/>
+          Sun: Closed
+        </p>
+      </div>
+
+      <!-- Center: Map pin SVG -->
+      <div class="contact-map-col">
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=1535+Ohio+St+Des+Moines+IA+50314"
+          target="_blank"
+          rel="noopener"
+          aria-label="Get directions to 1535 Ohio St, Des Moines, IA"
+          style="display:block;text-align:center;text-decoration:none;"
+        >
+          <!-- Large map pin matching the screenshot -->
+          <svg class="map-pin-svg" viewBox="0 0 120 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M60 5C35.15 5 15 25.15 15 50C15 85 60 155 60 155C60 155 105 85 105 50C105 25.15 84.85 5 60 5Z" stroke="#3196dc" stroke-width="3" fill="none"/>
+            <circle cx="60" cy="50" r="20" stroke="#3196dc" stroke-width="3" fill="none"/>
+          </svg>
+          <p style="font-size:0.8rem;color:#3196dc;margin-top:6px;">1535 Ohio St, Des Moines IA<br/>Get Directions →</p>
+        </a>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-col">
+        <form
+          action="https://formsubmit.co/roccify@gmail.com"
+          method="POST"
+          class="contact-form"
+        >
+          <input type="hidden" name="_subject" value="New inquiry – Elevate Clean Solutions"/>
+          <input type="hidden" name="_next" value="/thank-you"/>
+          <input type="hidden" name="_captcha" value="false"/>
+          <input type="text" name="_honey" style="display:none"/>
+
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your name" required class="form-input"/>
+            <input type="email" name="email" placeholder="Your e-mail" required class="form-input"/>
+          </div>
+          <input type="text" name="subject" placeholder="Subject" class="form-input" style="width:100%;margin-left:0;"/>
+          <textarea name="message" placeholder="Message" rows="6" required class="form-input form-textarea" style="width:100%;margin-left:0;"></textarea>
+          <button type="submit" class="btn-send">SEND A MESSAGE</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</MainLayout>

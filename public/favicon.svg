@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="6" fill="#d4e8f2"/>
+  <text x="10" y="46" font-family="Ubuntu,Arial,sans-serif" font-weight="700" font-size="28" fill="#1a3a5c">E</text>
+  <text x="32" y="46" font-family="Ubuntu,Arial,sans-serif" font-weight="300" font-style="italic" font-size="22" fill="#3196dc">c</text>
+</svg>

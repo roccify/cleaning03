@@ -1,0 +1,104 @@
+---
+const path = Astro.url.pathname;
+const services = [
+  { name: "Office Cleaning", id: "office-cleaning" },
+  { name: "Residential Deep Cleaning", id: "residential-deep-cleaning" },
+  { name: "Move-In / Move-Out Cleaning", id: "move-in-move-out-cleaning" },
+  { name: "Post-Construction Cleaning", id: "post-construction-cleaning" },
+  { name: "Carpet & Upholstery Cleaning", id: "carpet-upholstery-cleaning" },
+  { name: "Medical Facility Cleaning", id: "medical-facility-cleaning" },
+];
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <!-- Logo: "Elevate" bold dark + "Clean Solutions" light italic blue -->
+    <a href="/" class="logo" aria-label="Elevate Clean Solutions Home">
+      <span class="logo-be">Elevate</span><span class="logo-cleaner">Clean Solutions</span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav aria-label="Main">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/" class:list={[{active: path === '/'}]}>Home</a></li>
+        <li class="nav-has-dropdown">
+          <a href="/services" class:list={[{active: path.startsWith('/services')}]}>
+            Services
+            <svg style="display:inline;width:10px;height:10px;margin-left:3px;vertical-align:middle" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <ul class="nav-dropdown">
+            {services.map(s => (
+              <li><a href={`/services#${s.id}`}>{s.name}</a></li>
+            ))}
+          </ul>
+        </li>
+        <li><a href="/about" class:list={[{active: path === '/about'}]}>About</a></li>
+        <li><a href="/contact" class:list={[{active: path === '/contact'}]}>Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu overlay -->
+  <div id="mobile-menu" style="display:none; background:#d4e8f2; padding:16px 30px; border-top:1px solid rgba(26,58,92,0.1);">
+    <ul style="list-style:none; display:flex; flex-direction:column; gap:2px;">
+      <li><a href="/" style="display:block;padding:10px 0;font-size:0.9rem;color:#1a3a5c;border-bottom:1px solid rgba(26,58,92,0.08)">Home</a></li>
+      <li>
+        <a href="/services" style="display:block;padding:10px 0;font-size:0.9rem;color:#1a3a5c;border-bottom:1px solid rgba(26,58,92,0.08)">Services</a>
+        <ul style="list-style:none;padding-left:16px;">
+          {services.map(s => (
+            <li><a href={`/services#${s.id}`} style="display:block;padding:7px 0;font-size:0.82rem;color:#3196dc;border-bottom:1px solid rgba(26,58,92,0.05)">{s.name}</a></li>
+          ))}
+        </ul>
+      </li>
+      <li><a href="/about" style="display:block;padding:10px 0;font-size:0.9rem;color:#1a3a5c;border-bottom:1px solid rgba(26,58,92,0.08)">About</a></li>
+      <li><a href="/contact" style="display:block;padding:10px 0;font-size:0.9rem;color:#1a3a5c">Contact</a></li>
+      <li style="padding-top:16px;">
+        <a href="tel:+15152076289" style="color:#3196dc;font-weight:500;font-size:0.9rem;">(515) 207-6289</a>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.nav-has-dropdown { position: relative; }
+.nav-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: -12px;
+  background: white;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  list-style: none;
+  min-width: 220px;
+  border-top: 2px solid #3196dc;
+  z-index: 100;
+  padding: 6px 0;
+}
+.nav-has-dropdown:hover .nav-dropdown { display: block; }
+.nav-dropdown li a {
+  display: block;
+  padding: 8px 16px;
+  font-size: 0.8rem;
+  color: #444;
+  border-bottom: none !important;
+  white-space: nowrap;
+}
+.nav-dropdown li a:hover { background: #f0f7fb; color: #3196dc; }
+</style>
+
+<script>
+const btn = document.getElementById('hamburger');
+const menu = document.getElementById('mobile-menu');
+const bar = document.getElementById('mobile-bar');
+btn?.addEventListener('click', () => {
+  const open = menu?.style.display !== 'none';
+  if (menu) menu.style.display = open ? 'none' : 'block';
+  if (bar) bar.style.display = open ? 'flex' : 'none';
+  btn.setAttribute('aria-expanded', String(!open));
+});
+</script>
